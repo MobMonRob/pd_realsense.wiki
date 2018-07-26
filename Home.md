@@ -28,18 +28,25 @@ Für die oben gezeigten Outputs, wurden folgende Einstellungen verwendet:
   _"minimal_contour_length": 10_
 
 **debugging**
+
 True -Bildoutput; False – kein Bildoutput
 **objects**
+
 Pfad, an dem Objekte gespeichert werden
 **camera_max**
+
 Konturen, die weiter entfernt sind als camera_max werden nicht berücksichtigt [Angabe in m]
 **camera_min**
+
 Konturen, die näher liegen als camera_min werden nicht berücksichtigt [Angabe in m]
 **camera_thresh**
+
 ?
 **maximal_contour_difference**
+
 Legt fest wie groß der Unterschied zwischen zwei Konturen maximal sein darf, damit das Objekt getrackt wird
 **minimal_contour_length**
+
 Minimale Länge einer Kontur. Konturen werden als Vektor von Punkten gespeichert. Dieser Parameter bestimmt somit die minimale Länge des Vektors
 
 
@@ -52,12 +59,15 @@ Für den oben gezeigten Output wurden folgende Einstellungen verwendet:
   _"PointCloudTopic":"/camera/depth/color/points"_
 
 **unit**
+
 Die Tiefenkameras veröffentlichen ihre Tiefeninformation in verschiedenen Einheiten.
 Unit = 1 →  Kamera veröffentlicht in [m]
 Unit = 1000 → Kamera veröffentlicht in [mm]
 **DepthImageTopic**
+
 Vollständiger Name des Ros-Topics über das, das Tiefenbild veröffentlicht wird
 **PointCloudTopic**
+
 Vollständiger Name des Ros-Topics über das die PointCloud veröffentlicht wird
 
 
@@ -71,9 +81,11 @@ Veröffentlichte Topics
 		 z = 0 )
 
 **ohne Workaround**
+
 	Vektor( x = Verschiebung in x Richtung in [m];
 		 y = Verschiebung in y Richtung in [m];
 		 z = Abstand zum Objekt in [m])
 		
 ### object_recognition/orientation: 
+
 	Vektor: normalisierter Richtungsvektor (z = 0)
