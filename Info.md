@@ -9,7 +9,7 @@ This error can be ressolved by unplugging and plugging in again the camera.
 Command: `rs-enumerate-devices` (information about connected devices)
 
 
-A### vailable Topics (List can be obtained with: rostopic list; message type of topic can be inspected with:  rostopic type <topic>)
+### Available Topics (List can be obtained with: rostopic list; message type of topic can be inspected with:  rostopic type <topic>)
 `/camera/aligned_depth_to_color/camera_info`
 
 `/camera/aligned_depth_to_color/image_raw`
@@ -192,8 +192,9 @@ A### vailable Topics (List can be obtained with: rostopic list; message type of 
 type `realsense-viewer`to the terminal
 
 ### open questions
-Invalid Value in rs2_get_option(options:0x7f08780053f0, option:Enable Auto Exposure):
-get_xu(id=11) failed! Last Error: Input/output error`#
+
+`Invalid Value in rs2_get_option(options:0x7f08780053f0, option:Enable Auto Exposure):
+get_xu(id=11) failed! Last Error: Input/output error`
 
 
 
