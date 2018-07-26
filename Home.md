@@ -1,17 +1,13 @@
 
 ## Launch Camera:
 
-roslaunch realsense2_camera rs_rgbd.launch
+`roslaunch realsense2_camera rs_rgbd.launch`
 
 (Je nach launch-File werden unterschiedlich Topics veröffentlicht. Die launch-Files können jedoch so angepasst werden, dass alle benötigten Topics veröffentlicht werden)
 
 ## Starte ObjectFinder.py:
 
-navigiere zu ~/workspace/src/object_detection_rs/scripts und gebe
-
-./ObjectFinder.py
-
-ein.
+navigiere zu` ~/workspace/src/object_detection_rs/scripts` und gebe`./ObjectFinder.py` ein.
 
 Folgender Bildoutput ist zu erwarten:
 Abstand Unterseite (die Seite auf der die Sensoren sind, und nicht der Schriftzug) der Kamera zu Boden: 67,5 cm
